@@ -3,16 +3,8 @@
     "op": "Conv2dFwdOp",
     "config": "test_conv2d_bench[stride2-bias-bfloat16]",
     "base_ms": 0.006272,
-    "curr_ms": 0.006977,
-    "delta_pct": 11.240433673469386,
-    "tflops": 7.89854
-  },
-  {
-    "op": "TopKTopPMaskFwdOp",
-    "config": "test_top_k_top_p_mask_bench[llama-8b-b1-float32]",
-    "base_ms": 0.032769,
-    "curr_ms": 0.036256,
-    "delta_pct": 10.64115474991607,
-    "tflops": 0.00708332
+    "curr_ms": 0.006976,
+    "delta_pct": 11.224489795918378,
+    "tflops": 7.89967
   }
 ]
