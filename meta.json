@@ -1,6 +1,6 @@
 {
-  "commit": "09459d1c970188ba2051dc5c378fa9a6b212b367",
-  "date": "2026-12-10",
+  "commit": "4d853a7303c6fa1dda55c857b560e2f91b7d2b2a",
+  "date": "2026-12-11",
   "environment": {
     "cuda": "13.2",
     "driver": "610.57.04",
@@ -13,7 +13,7 @@
     "sm_clock_max_mhz": 1980.0,
     "sm_clock_mhz": 1500.0,
     "tilelang": "0.1.16",
-    "tileops": "0.1.1.dev442+g09459d1c9",
+    "tileops": "0.1.1.dev446+g4d853a730",
     "torch": "2.14.0+cu132",
     "warmup_ms": 25.0
   },
@@ -226,7 +226,7 @@
     "tiktoken": "0.13.0",
     "tile_kernels": "2.1.0",
     "tilelang": "0.1.16",
-    "tileops": "0.1.1.dev442+g09459d1c9",
+    "tileops": "0.1.1.dev446+g4d853a730",
     "tokenizers": "0.23.3",
     "tokenspeed-mla": "2.0.3",
     "tokenspeed-triton": "3.9.10.post20261028",
@@ -255,5 +255,5 @@
     "yarl": "1.25.1",
     "z3-solver": "4.15.4.0"
   },
-  "run_id": "48587200186"
+  "run_id": "48819999292"
 }
