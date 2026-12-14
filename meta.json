@@ -1,11 +1,12 @@
 {
-  "commit": "d525bae628d8af443b3a81acbc65b6210e8da6af",
+  "commit": "91d19da34953d71fb6f7da2c5f10a4b7101020f0",
   "date": "2026-12-14",
   "environment": {
     "cuda": "13.2",
     "driver": "610.57.04",
     "gpu": "NVIDIA H200",
-    "image": "ghcr.io/tile-ai/tileops-ci-runner:cuda13.2-torch2.14-tilelang0.1.16",
+    "image": "ghcr.io/tile-ai/tileops-ci-runner@sha256:408a17617c406585f4ee01f4a05b3bb68d5171a686aabe02dbd8fbb6b7e49c31",
+    "image_digest": "sha256:408a17617c406585f4ee01f4a05b3bb68d5171a686aabe02dbd8fbb6b7e49c31",
     "memory_clock_mhz": 3201.0,
     "mig": "Disabled",
     "power_limit_w": 700.0,
@@ -13,7 +14,7 @@
     "sm_clock_max_mhz": 1980.0,
     "sm_clock_mhz": 1500.0,
     "tilelang": "0.1.16",
-    "tileops": "0.1.1.dev470+gd525bae62",
+    "tileops": "0.1.1.dev475+g91d19da34",
     "torch": "2.14.0+cu132",
     "warmup_ms": 25.0
   },
@@ -103,6 +104,7 @@
     "jmespath": "1.1.0",
     "jsonschema": "4.26.0",
     "jsonschema-specifications": "2025.9.1",
+    "kernels": "0.19.1",
     "lark": "1.2.2",
     "llguidance": "1.7.6",
     "llvmlite": "0.47.0",
@@ -174,7 +176,7 @@
     "patchelf": "0.19.1.0",
     "pathspec": "1.1.1",
     "pillow": "13.0.0",
-    "pip": "26.3",
+    "pip": "26.3.1",
     "pluggy": "1.6.0",
     "prometheus-fastapi-instrumentator": "8.1.0",
     "prometheus_client": "0.26.0",
@@ -226,17 +228,18 @@
     "tiktoken": "0.13.0",
     "tile_kernels": "2.1.0",
     "tilelang": "0.1.16",
-    "tileops": "0.1.1.dev470+gd525bae62",
+    "tileops": "0.1.1.dev475+g91d19da34",
     "tokenizers": "0.23.3",
     "tokenspeed-mla": "2.0.3",
     "tokenspeed-triton": "3.9.10.post20261028",
+    "tomlkit": "0.15.3",
     "torch": "2.14.0+cu132",
     "torch_c_dlpack_ext": "0.1.5",
     "torchaudio": "2.11.0+cpu",
     "torchcodec": "0.15.0+cu132",
     "torchvision": "0.29.0+cu132",
     "tqdm": "4.67.3",
-    "transformers": "5.22.2",
+    "transformers": "5.27.1",
     "triton": "3.8.0",
     "truststore": "0.10.4",
     "typer": "0.27.1",
@@ -255,5 +258,5 @@
     "yarl": "1.25.1",
     "z3-solver": "4.15.4.0"
   },
-  "run_id": "49131228575"
+  "run_id": "49328964536"
 }
