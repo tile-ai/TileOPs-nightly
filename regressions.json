@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "op": "SamplingFromProbsFwdOp",
+    "config": "test_sampling_from_probs_bench[llama-8b-b256]",
+    "base_ms": 0.048609,
+    "curr_ms": 0.0536805,
+    "delta_pct": 10.433253101277542,
+    "tflops": 0.611652
+  }
+]
