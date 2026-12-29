@@ -1,12 +1,12 @@
 {
-  "commit": "1c6bf9748ea6e9b68088da42ed87a9e89e4ec011",
-  "date": "2026-12-28",
+  "commit": "47ed45b2741ddf7f37772941e3c8a327aa62e7e6",
+  "date": "2026-12-29",
   "environment": {
     "cuda": "13.2",
     "driver": "610.57.04",
     "gpu": "NVIDIA H200",
-    "image": "ghcr.io/tile-ai/tileops-ci-runner@sha256:408a17617c406585f4ee01f4a05b3bb68d5171a686aabe02dbd8fbb6b7e49c31",
-    "image_digest": "sha256:408a17617c406585f4ee01f4a05b3bb68d5171a686aabe02dbd8fbb6b7e49c31",
+    "image": "ghcr.io/tile-ai/tileops-dev:cuda13.2-torch2.14-tilelang0.1.16@sha256:10e95c1cb7a32d2bc785f8063b5c18a7830ceb4d0193077b1f20a57d9eb41c1e",
+    "image_digest": "sha256:10e95c1cb7a32d2bc785f8063b5c18a7830ceb4d0193077b1f20a57d9eb41c1e",
     "memory_clock_mhz": 3201.0,
     "mig": "Disabled",
     "power_limit_w": 700.0,
@@ -14,7 +14,7 @@
     "sm_clock_max_mhz": 1980.0,
     "sm_clock_mhz": 1500.0,
     "tilelang": "0.1.16",
-    "tileops": "0.1.1.dev567+g1c6bf9748",
+    "tileops": "0.1.1.dev578+g47ed45b27",
     "torch": "2.14.0+cu132",
     "warmup_ms": 25.0
   },
@@ -228,7 +228,7 @@
     "tiktoken": "0.13.0",
     "tile_kernels": "2.1.0",
     "tilelang": "0.1.16",
-    "tileops": "0.1.1.dev567+g1c6bf9748",
+    "tileops": "0.1.1.dev578+g47ed45b27",
     "tokenizers": "0.23.3",
     "tokenspeed-mla": "2.0.3",
     "tokenspeed-triton": "3.9.10.post20261028",
@@ -258,5 +258,5 @@
     "yarl": "1.25.1",
     "z3-solver": "4.15.4.0"
   },
-  "run_id": "52331844114"
+  "run_id": "52558590572"
 }
